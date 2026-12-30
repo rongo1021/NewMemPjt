@@ -173,11 +173,12 @@ public class MemberDao extends DatabaseConnection {
 			
 			conn = getConnetction();
 			
-			String sql = "delete from tbl_member " + "where memId = ?";
+			String sql = "delete from tbl_member " + "where memId = ? and memPw = ?";
 			
 			pstmt = conn.prepareStatement(sql);
 			
 			pstmt.setString(1, memberDto.getMemId());
+			pstmt.setString(2, memberDto.getMemPw());
 			
 			result = pstmt.executeUpdate();
 			
