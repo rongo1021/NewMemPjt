@@ -1,0 +1,13 @@
+build/
+bin/
+*.class
+*.war
+*.log
+*.tmp
+*.bak
+.metadata/
+.recommenders/
+Servers/
+.DS_Store
+Thumbs.db
+desktop.ini
